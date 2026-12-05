@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-05T04:15:49.823Z",
+  "checked_at": "2026-12-05T19:13:05.433Z",
   "code_integrity": true,
   "check_environment": "github_actions",
   "catalog_valid": true,
@@ -18,8 +18,8 @@
           "ok": true,
           "check_kind": "live_media_sample",
           "live_media_checked": true,
-          "checked_at": "2026-12-05T04:15:27.866Z",
-          "milliseconds": 8294,
+          "checked_at": "2026-12-05T19:12:46.461Z",
+          "milliseconds": 8626,
           "media_sequence_advanced": true,
           "sample_bytes": 65536
         }
@@ -40,8 +40,8 @@
           "ok": true,
           "check_kind": "live_media_sample",
           "live_media_checked": true,
-          "checked_at": "2026-12-05T04:15:24.864Z",
-          "milliseconds": 5318,
+          "checked_at": "2026-12-05T19:12:43.930Z",
+          "milliseconds": 5994,
           "media_sequence_advanced": true,
           "sample_bytes": 65536
         }
@@ -62,8 +62,8 @@
           "ok": true,
           "check_kind": "live_media_sample",
           "live_media_checked": true,
-          "checked_at": "2026-12-05T04:15:28.027Z",
-          "milliseconds": 8342,
+          "checked_at": "2026-12-05T19:12:43.955Z",
+          "milliseconds": 6013,
           "media_sequence_advanced": true,
           "sample_bytes": 65536
         }
@@ -84,8 +84,8 @@
           "ok": true,
           "check_kind": "live_media_sample",
           "live_media_checked": true,
-          "checked_at": "2026-12-05T04:15:29.799Z",
-          "milliseconds": 4796,
+          "checked_at": "2026-12-05T19:12:52.250Z",
+          "milliseconds": 8314,
           "media_sequence_advanced": true,
           "sample_bytes": 65536
         },
@@ -93,10 +93,10 @@
           "resolver": "zzbrtv",
           "id": 100714,
           "ok": false,
-          "checked_at": "2026-12-05T04:15:46.824Z",
+          "checked_at": "2026-12-05T19:13:05.433Z",
           "stage": "official_directory",
           "reason": "network_error",
-          "milliseconds": 21819
+          "milliseconds": 21495
         }
       ],
       "ok": true,
@@ -113,10 +113,10 @@
           "resolver": "zzbrtv",
           "id": 107447,
           "ok": false,
-          "checked_at": "2026-12-05T04:15:49.822Z",
+          "checked_at": "2026-12-05T19:13:05.433Z",
           "stage": "official_directory",
           "reason": "network_error",
-          "milliseconds": 21956
+          "milliseconds": 21478
         }
       ],
       "ok": false,
@@ -128,7 +128,7 @@
   "all_checks_passed": false,
   "limitations": "HLS: small HTTP media samples. RTMP: bounded FFmpeg audio/video decode. WebView: official page response only, no current live-media verification. Prior device evidence is explicitly dated. Not current television, sound, sustained-viewing, or household acceptance.",
   "publication": {
-    "updated_at": "2026-12-05T12:15:49.881419+08:00",
+    "updated_at": "2026-12-06T03:13:05.508775+08:00",
     "updated": true,
     "kept_previous_files": false,
     "epg_updated": true,
@@ -139,20 +139,25 @@
     "ok": true,
     "upstream": "https://raw.githubusercontent.com/mytv-android/myEPG/master/output/epg.gz",
     "exact_match_counts": {
-      "河南卫视": 106,
-      "河南都市": 44,
-      "河南民生": 43,
+      "河南卫视": 80,
+      "河南都市": 26,
+      "河南民生": 25,
       "郑州新闻综合": 0,
       "郑州都市生活": 0
     },
     "explicit_no_data_channels": [
+      "河南都市",
+      "河南民生",
       "郑州新闻综合",
       "郑州都市生活"
     ],
-    "stale_upstream_mapping_channels": [],
-    "mapped_programme_data_complete": true,
+    "stale_upstream_mapping_channels": [
+      "河南都市",
+      "河南民生"
+    ],
+    "mapped_programme_data_complete": false,
     "programme_data_complete": false,
     "rejected_invalid_entries": 9,
-    "sha256": "83c7dfb004158427c98e09ce4caee2710f3533e488901ca96dbf7fd6a6471e85"
+    "sha256": "1028c2d786999724f05deaa54ccce2d4491089f9f4df9dcce6b6e652650d03e0"
   }
 }
